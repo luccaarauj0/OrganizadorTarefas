@@ -25,7 +25,7 @@ namespace OrganizadorTarefas
         public override void ExibirDados()
         {
             base.ExibirDados();
-            Console.WriteLine("=== CATEGORIA TAREFA ===");
+            Console.WriteLine("=== CATEGORIA DA TAREFA ===");
             Console.WriteLine("\nCategoria: {0}", Categoria);
         }
     }
