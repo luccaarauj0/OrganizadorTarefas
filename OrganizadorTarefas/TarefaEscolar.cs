@@ -35,10 +35,8 @@ namespace OrganizadorTarefas
         public override void ExibirDados()
         {
             base.ExibirDados();
-            Console.WriteLine("=== MATÉRIA DA TAREFA ===");
-            Console.WriteLine("\nMatéria: {0}", Materia);
-            Console.WriteLine("=== DATA DE ENTREGA DA TAREFA ===");
-            Console.WriteLine("\nData de Entrega: {0}", DataEntrega);
+            Console.WriteLine("MATÉRIA: {0}", Materia);
+            Console.WriteLine("DATA DE ENTREGA: {0}", DataEntrega);
         }
     }
 }

@@ -40,10 +40,10 @@ namespace OrganizadorTarefas
         public virtual void ExibirDados()
         {
 
-            Console.WriteLine("=== DESCRIÇÃO DA TAREFA ===");
-            Console.WriteLine("\nDescrição: {0}",Descricao);
-            Console.WriteLine("=== STATUS DA TAREFA ===");
-            Console.WriteLine("\nStatus: {0}", Concluida?"Concluida":"Não Concluida");
+            
+            Console.WriteLine("DESCRIÇÃO: {0}", Descricao);
+            
+            Console.WriteLine("STATUS: {0}", Concluida?"Concluida":"Não Concluida");
 
         }
     }
