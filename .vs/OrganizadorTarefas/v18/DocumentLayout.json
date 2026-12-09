@@ -7,7 +7,11 @@
       "RelativeMoniker": "D:0:0:{933693B3-ACA1-4864-BF75-ACAB7DD8D889}|OrganizadorTarefas\\OrganizadorTarefas.csproj|solutionrelative:organizadortarefas\\tarefa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{933693B3-ACA1-4864-BF75-ACAB7DD8D889}|OrganizadorTarefas\\OrganizadorTarefas.csproj|c:\\users\\pc\\source\\repos\\organizadortarefas\\organizadortarefas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{933693B3-ACA1-4864-BF75-ACAB7DD8D889}|OrganizadorTarefas\\OrganizadorTarefas.csproj|c:\\users\\pc\\source\\repos\\organizadortarefas\\organizadortarefas\\tarefapessoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{933693B3-ACA1-4864-BF75-ACAB7DD8D889}|OrganizadorTarefas\\OrganizadorTarefas.csproj|solutionrelative:organizadortarefas\\tarefapessoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933693B3-ACA1-4864-BF75-ACAB7DD8D889}|OrganizadorTarefas\\OrganizadorTarefas.csproj|C:\\Users\\pc\\source\\repos\\OrganizadorTarefas\\organizadortarefas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{933693B3-ACA1-4864-BF75-ACAB7DD8D889}|OrganizadorTarefas\\OrganizadorTarefas.csproj|solutionrelative:organizadortarefas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TarefaPessoal.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\OrganizadorTarefas\\OrganizadorTarefas\\TarefaPessoal.cs",
+              "RelativeDocumentMoniker": "OrganizadorTarefas\\TarefaPessoal.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\OrganizadorTarefas\\OrganizadorTarefas\\TarefaPessoal.cs",
+              "RelativeToolTip": "OrganizadorTarefas\\TarefaPessoal.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:15:18.002Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -32,14 +49,14 @@
               "RelativeDocumentMoniker": "OrganizadorTarefas\\Tarefa.cs",
               "ToolTip": "C:\\Users\\pc\\source\\repos\\OrganizadorTarefas\\OrganizadorTarefas\\Tarefa.cs",
               "RelativeToolTip": "OrganizadorTarefas\\Tarefa.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAABLAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T22:07:16.97Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\OrganizadorTarefas\\OrganizadorTarefas\\Program.cs",
               "RelativeDocumentMoniker": "OrganizadorTarefas\\Program.cs",
@@ -47,8 +64,7 @@
               "RelativeToolTip": "OrganizadorTarefas\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T21:29:31.748Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T21:29:31.748Z"
             }
           ]
         }
